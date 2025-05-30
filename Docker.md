@@ -8,3 +8,5 @@ Dit brengt enkele voordelen met zich mee:
 
 2. De container wordt niet beïnvloed van buitenaf door andere software. Daardoor kun je er zeker van zijn dat de applicatie altijd op dezelfde manier werkt, ongeacht op welke computer of server ze draait.
 
+Vóór Docker gebruikten ontwikkelaars voornamelijk virtual machines om hun applicaties te isoleren. Dit nam veel geheugen en opslag in beslag, en het duurde lang om op te starten. De containers van Docker zijn lichter en lossen deze problemen voor een groot deel op.
+
