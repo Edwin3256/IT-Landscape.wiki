@@ -19,4 +19,13 @@ Vóór Docker gebruikten ontwikkelaars voornamelijk virtual machines om hun appl
 ![](https://github.com/user-attachments/assets/047320c9-664a-4fde-9e4c-12c816b24dab)
 
 # Installatie
-qdsf
+
+Ga naar de officiële website van Docker: [www.docker.com](https://www.docker.com/).
+Druk op de knop 'Download Docker Desktop' en kies de juiste download afhankelijk van uw besturingssysteem.
+
+![image](https://github.com/user-attachments/assets/79e7c0ec-c706-4733-a8d5-6f4c2dc1d07b)
+
+
+
+
+
