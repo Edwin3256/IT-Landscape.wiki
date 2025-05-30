@@ -20,13 +20,13 @@ Vóór Docker gebruikten ontwikkelaars voornamelijk virtual machines om hun appl
 
 # Installatie
 
-## Download Docker Desktop
+### Download Docker Desktop
 Ga naar de officiële website van Docker: [www.docker.com](https://www.docker.com/).
 Druk op de knop 'Download Docker Desktop' en kies de juiste download afhankelijk van uw besturingssysteem.
 
 ![image](https://github.com/user-attachments/assets/79e7c0ec-c706-4733-a8d5-6f4c2dc1d07b)
 
-## Open het gedownloade .exe-bestand
+### Open het gedownloade .exe-bestand
 Dit kan via uw file system onder downloads, of via de downloads in de browser.
 
 ![image](https://github.com/user-attachments/assets/8dbbef86-aa84-4b30-b70c-a5bd93c336cd)
