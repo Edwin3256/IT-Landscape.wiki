@@ -18,3 +18,5 @@ Vóór Docker gebruikten ontwikkelaars voornamelijk virtual machines om hun appl
 
 ![](https://github.com/user-attachments/assets/047320c9-664a-4fde-9e4c-12c816b24dab)
 
+# Installatie
+qdsf
