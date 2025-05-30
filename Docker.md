@@ -14,5 +14,7 @@ Naast het snel en betrouwbaar deployen van applicaties wordt Docker concreet geb
 
 Vóór Docker gebruikten ontwikkelaars voornamelijk virtual machines om hun applicaties te isoleren. Dit nam veel geheugen en opslag in beslag, en het duurde lang om op te starten. De containers van Docker zijn lichter en lossen deze problemen voor een groot deel op. Sinds de lancering van Docker in 2013 is het uitgegroeid tot de industriestandaard op vlak van het isoleren van applicaties. Dit succes werd mede mogelijk gemaakt door de software open-source te lanceren, waardoor het snel door ontwikkelaars werd opgepakt. Bovendien groeide er een grote community, mede dankzij platformen zoals Docker Hub voor het delen van containerimages.
 
+'Docker' op Google Trends:
+
 ![Screenshot 2025-05-30 at 19-38-49 Docker - Verkennen - Google Trends](https://github.com/user-attachments/assets/047320c9-664a-4fde-9e4c-12c816b24dab)
 
