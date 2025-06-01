@@ -53,5 +53,3 @@ Als alles goed verlopen is, is Docker geïnstalleerd en kan je het programma ope
 # Basiscommando's
 
 **Docker Build**
-
-
