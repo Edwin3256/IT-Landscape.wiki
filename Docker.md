@@ -40,7 +40,8 @@ Docker zal automatisch de installatie van WSL 2 voorstellen als je dat nog niet 
 Herstart je computer
 Na de installatie kan er gevraagd worden om je computer te herstarten.
 
-<span style="font-size: 2em; font-weight: bold;">Open Docker Desktop</span>
+<span style="font-size: 5em; font-weight: bold;">Open Docker Desktop</span>
+
 Als alles goed verlopen is, is Docker geïnstalleerd en kan je het programma openen via de windows zoekbalk of een shortcut op het bureaublad indien je dit geselecteerd hebt tijdens de installatie.
 
 ![image](https://github.com/user-attachments/assets/3d04285c-bfe3-47a2-83fa-73f6dd23a7fa)
