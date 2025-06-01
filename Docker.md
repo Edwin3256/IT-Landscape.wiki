@@ -20,27 +20,31 @@ Vóór Docker gebruikten ontwikkelaars voornamelijk virtual machines om hun appl
 
 # Installatie
 
-### Download Docker Desktop
+**Download Docker Desktop**
+
 Ga naar de officiële website van Docker: [www.docker.com](https://www.docker.com/).
 Druk op de knop 'Download Docker Desktop' en kies de juiste download afhankelijk van uw besturingssysteem.
 
 ![image](https://github.com/user-attachments/assets/79e7c0ec-c706-4733-a8d5-6f4c2dc1d07b)
 
-### Open het gedownloade .exe-bestand
+**Open het gedownloade .exe-bestand**
+
 Dit kan via uw file system onder downloads, of via de downloads in de browser.
 
 ![image](https://github.com/user-attachments/assets/8dbbef86-aa84-4b30-b70c-a5bd93c336cd)
 
-### Volg de installatiewizard
+**Volg de installatiewizard**
+
 Laat de standaardopties aanstaan, klik op 'Next' om door te gaan.
 Docker zal automatisch de installatie van WSL 2 voorstellen als je dat nog niet hebt. Volg indien nodig de instructies.
 
 ![image](https://github.com/user-attachments/assets/e12b2b5c-8d3c-4fa1-8c49-1514de821087)
 
-Herstart je computer
+**Herstart je computer**
+
 Na de installatie kan er gevraagd worden om je computer te herstarten.
 
-<span style="font-size: 5em; font-weight: bold;">Open Docker Desktop</span>
+**Open Docker Desktop**
 
 Als alles goed verlopen is, is Docker geïnstalleerd en kan je het programma openen via de windows zoekbalk of een shortcut op het bureaublad indien je dit geselecteerd hebt tijdens de installatie.
 
@@ -48,4 +52,6 @@ Als alles goed verlopen is, is Docker geïnstalleerd en kan je het programma ope
 
 # Basiscommando's
 
-### Docker Build
+**Docker Build**
+
+
