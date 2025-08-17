@@ -85,8 +85,20 @@ Bepaalt welk programma opstart wanneer je een container creëert.
 Dit geeft een argument mee aan het ENTRYPOINT commando. Zodra de container is opgestart wordt dit commando uitgevoerd: 'node main.js'.
 
 # Docker Compose
-Het kan handig zijn om je applicatie op te delen in meerdere containers (Bv. een container voor een webserver en een container voor een database). Zo kun je bepaalde onderdelen van je applicatie herbruiken en heb je seperation of concerns. 
+Het kan handig zijn om je applicatie op te delen in meerdere containers (Bv. een container voor een webserver en een container voor een database). Zo kun je bepaalde onderdelen van je applicatie herbruiken en heb je separation of concerns. 
 
 Bij applicaties die meerdere containers parallel runnen, gebruiken we Docker Compose. Met Docker Compose kun je eenvoudig de verschillende containers beheren en opstarten. In een docker-compose.yaml bestand geef je aan welke containers, netwerken en opslag de applicatie gebruikt.
 
+![image](https://github.com/user-attachments/assets/b497b8e1-b425-43f9-82e7-432af29aaa06)
+
 Dit zijn de voornaamste voordelen:
+
+1. Start en beheert meerdere containers tegelijk.
+
+2. Zorgt voor automatische netwerken tussen containers.
+
+3. Maakt services herbruikbaar en schaalbaar.
+
+4. Ondersteunt persistentie via volumes.
+
+5. Alle configuratie staat overzichtelijk in één bestand.
