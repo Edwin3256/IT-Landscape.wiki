@@ -101,9 +101,9 @@ Hier is een voorbeel van een docker-compose.yaml bestand:
 
 **`version: '3.9'`** staat voor de versie van het Docker Compose file format.
 
-Daaronder worden de services geconfigureert. Bij het starten van Docker Compose wordt voor elke service een container aangemaakt.
+Daaronder worden de services geconfigureert. Bij het starten van Docker Compose wordt voor elke service een container aangemaakt.\
 Er zijn 2 services in ons voorbeeld, een webserver **`web`** en een database **`db`**. Bij elke service geef je een image mee.
 
-Bij de **`web`** service configureren we ook een working directory en de poorten via **`ports: "3000:3000"`**. Links is de poort op de host waar je het kan bereiken (3000), rechts is de poort in de container waar je applicatie draait (ook 3000 in dit geval). 
-Met **`depends_on: - db`** maken we duidelijk dat **`web`** afhankelijk is van **`db`**, waardoor **`db`** eerder opstart.
+Bij de **`web`** service configureren we ook een working directory en de poorten via **`ports: "3000:3000"`**. Links is de poort op de host waar je het kan bereiken (3000), rechts is de poort in de container waar je applicatie draait (ook 3000 in dit geval).\
+Met **`depends_on: - db`** maken we duidelijk dat **`web`** afhankelijk is van **`db`**, waardoor **`db`** eerder opstart.\
 Ten slotte geven we het commando mee dat moet uitgevoerd worden zodra de container is opgestart met **`command: node server.js`**.
