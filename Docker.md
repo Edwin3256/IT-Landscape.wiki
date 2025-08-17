@@ -97,4 +97,4 @@ Voor elke container in je applicatie beschrijf je een 'service' in het .yaml bes
 
 Hier is een voorbeel van een docker-compose.yaml bestand:
 
-![image](https://github.com/user-attachments/assets/c55fec77-3db0-4771-b556-9d11c70beaad)
+![image](https://github.com/user-attachments/assets/822ba33a-da5c-4ada-bd5a-6f70368cfa0b)
