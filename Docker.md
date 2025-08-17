@@ -63,8 +63,23 @@ Hier is een voorbeeld van een Dockerfile:
 
 ![image](https://github.com/user-attachments/assets/fb864a1d-d251-4512-b17d-51251f5238ba)
 
-**FROM node:16** => Specifieert de base image die je gebruikt, in dit geval is het de base image van node.js v16. De base image is waarop je docker image op verder bouwt. Meestal is het een bestaand besturingssysteem of runtime (bv. node:18, python:3.11, ubuntu).
+**FROM node:16**
+Specifieert de base image die je gebruikt, in dit geval is het de base image van node.js v16. De base image is waarop je docker image op verder bouwt. Meestal is het een bestaand besturingssysteem of runtime (bv. node:18, python:3.11, ubuntu).
 
-**WORKDIR /app** => Zet je huidige map (working directory) op '/app'. Hiermee kan je relative paths gebruiken zoals bij het COPY commando. Vanaf nu gaat de Dockerfile alle commando's uitvoeren vanuit deze map.
+**WORKDIR /app**
+Zet je huidige map (working directory) op '/app'. Hiermee kan je relative paths gebruiken zoals bij het COPY commando. Vanaf nu gaat de Dockerfile alle commando's uitvoeren vanuit deze map.
 
-**COPY package.json .** / **COPY package-lock.json .** => Kopieert 'package.json' en 'package-lock.json' van je lokale map naar de working directory in je container ('.'). Je kan in plaats van '.' ook een andere map in de container opgeven.
+**COPY package.json .** / **COPY package-lock.json .**
+Kopieert 'package.json' en 'package-lock.json' van je lokale map naar de working directory in je container ('.'). Je kan in plaats van '.' ook een andere map in de container opgeven.
+
+**RUN npm install**
+Deze instructie voert npm install uit binnen het bestandssysteem van de container en haalt de dependencies van je project op.
+
+**COPY main.js**
+Kopieert de source code van je applicatie naar de container.
+
+**ENTRYPOINT ["node"]**
+Bepaald welk programma opstart wanneer je een container creëert.
+
+**CMD ["main.js"]**
+Dit geeft een argument mee aan het ENTRYPOINT commando. Zodra de container is opgestart wordt dit commando uitgevoerd: 'node main.js'.
