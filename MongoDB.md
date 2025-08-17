@@ -10,4 +10,4 @@ Dit heeft enkele voordelen:
 
 2. Goed voor ongestructureerde data die geen blauwdruk volgt zoals bij een SQL database.
 
-3. Flexibel, het maakt niet uit dat verschillende documenten in dezelfde collectie verschillende velden hebben.
+3. Flexibel, verschillende documenten in dezelfde collectie kunnen verschillende velden hebben.
