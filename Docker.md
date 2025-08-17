@@ -53,3 +53,7 @@ Als alles goed verlopen is, is Docker geïnstalleerd en kan je het programma ope
 # Basiscommando's
 
 **Docker Build**
+
+# Dockerfile
+
+Een Dockerfile is een text file met instructies voor het bouwen van een Docker image. Het is de blauwdruk van een Docker container.
