@@ -83,3 +83,6 @@ Bepaalt welk programma opstart wanneer je een container creëert.
 
 **CMD ["main.js"]**\
 Dit geeft een argument mee aan het ENTRYPOINT commando. Zodra de container is opgestart wordt dit commando uitgevoerd: 'node main.js'.
+
+# Docker Compose
+
