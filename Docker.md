@@ -103,3 +103,6 @@ Hier is een voorbeel van een docker-compose.yaml bestand:
 
 Daaronder worden de services geconfigureert. Bij het starten van Docker Compose wordt voor elke service een container aangemaakt.
 Er zijn 2 services in ons voorbeeld, een webserver **`web`** en een database **`db`**. Bij elke service geef je een image mee.
+
+Bij de **`web`** service configureren we ook een working directory en de poorten via **`ports: "3000:3000"`**. Links is de poort op de host waar je het kan bereiken (3000), rechts is de poort in de container waar je applicatie draait (ook 3000 in dit geval). 
+Met **`depends_on: - db`** maken we duidelijk dat **`web`** afhankelijk is van **`db`**, waardoor **`db`** eerder opstart
