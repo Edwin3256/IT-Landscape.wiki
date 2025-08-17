@@ -70,19 +70,15 @@ Specifieert de base image die je gebruikt, in dit geval is het de base image van
 Zet je huidige map (working directory) op '/app'. Hiermee kan je relative paths gebruiken zoals bij het COPY commando. Vanaf nu gaat de Dockerfile alle commando's uitvoeren vanuit deze map.
 
 **COPY package.json .** / **COPY package-lock.json .**
-
 Kopieert 'package.json' en 'package-lock.json' van je lokale map naar de working directory in je container ('.'). Je kan in plaats van '.' ook een andere map in de container opgeven.
 
 **RUN npm install**
-
 Deze instructie voert npm install uit binnen het bestandssysteem van de container en haalt de dependencies van je project op.
 
 **COPY main.js**
-
 Kopieert de source code van je applicatie naar de container.
 
 **ENTRYPOINT ["node"]**
-
 Bepaald welk programma opstart wanneer je een container creëert.
 
 **CMD ["main.js"]**
