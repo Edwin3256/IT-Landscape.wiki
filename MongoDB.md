@@ -8,6 +8,6 @@ Dit heeft enkele voordelen:
 
 1. Schaalbaar, je kan nieuwe velden toevoegen zonder bestaande data aan te passen.
 
-2. Goed voor ongestructureerde data die geen blauwdruk volgt zoals bij een SQL database.
+2. Goed voor ongestructureerde data die niet uniform is.
 
 3. Flexibel, verschillende documenten in dezelfde collectie kunnen verschillende velden hebben.
