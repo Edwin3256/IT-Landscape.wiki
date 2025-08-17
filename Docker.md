@@ -56,4 +56,11 @@ Als alles goed verlopen is, is Docker geïnstalleerd en kan je het programma ope
 
 # Dockerfile
 
-Een Dockerfile is een text file met instructies voor het bouwen van een Docker image. Het is de blauwdruk van een Docker container.
+Een Dockerfile is een text file met instructies voor het bouwen van een Docker image. Het is de blauwdruk van een Docker container. 
+Een Docker image is een bundel van je code, dependencies, configuratiebestanden... alles wat nodig is om de applicatie te runnen. 
+
+Hier is een voorbeeld van een Dockerfile:
+
+![image](https://github.com/user-attachments/assets/fb864a1d-d251-4512-b17d-51251f5238ba)
+
+
