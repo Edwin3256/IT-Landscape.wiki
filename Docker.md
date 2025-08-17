@@ -95,14 +95,6 @@ Voor elke container in je applicatie beschrijf je een 'service' in het .yaml bes
 
 'Volumes' zijn een manier om data van de containers op te slaan op het host-systeem. Zodra een container wordt gestopt, gaat normaal alle data verloren, maar een volume geeft aan waar de container de data extern moet opslaan. Je kan een volume gebruiken om bv. de data van een database container op te slaan.
 
-Dit zijn de voornaamste voordelen:
+Hier is een voorbeel van een docker-compose.yaml bestand:
 
-1. Start en beheert meerdere containers tegelijk.
-
-2. Zorgt voor automatische netwerken tussen containers.
-
-3. Maakt services herbruikbaar en schaalbaar.
-
-4. Ondersteunt persistentie via volumes.
-
-5. Alle configuratie staat overzichtelijk in één bestand.
+![image](https://github.com/user-attachments/assets/c55fec77-3db0-4771-b556-9d11c70beaad)
