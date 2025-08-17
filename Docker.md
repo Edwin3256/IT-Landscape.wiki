@@ -91,6 +91,10 @@ Bij applicaties die meerdere containers parallel runnen, gebruiken we Docker Com
 
 ![image](https://github.com/user-attachments/assets/b497b8e1-b425-43f9-82e7-432af29aaa06)
 
+Voor elke container in je applicatie beschrijf je een 'service' in het .yaml bestand. Deze service bevat onder andere de image van de container en andere informatie zoals de relatie met andere containers en volumes. Je kan ook aangeven welke container afhankelijk is van een andere container, zo worden ze in de juiste volgorde opgestart. De database moet voor de webserver opgestart worden bijvoorbeeld.
+
+'Volumes' zijn een manier om data van de containers op te slaan op het host-systeem. Zodra een container wordt gestopt, gaat normaal alle data verloren, maar een volume geeft aan waar de container de data extern moet opslaan. Je kan een volume gebruiken om bv. de data van een database container op te slaan.
+
 Dit zijn de voornaamste voordelen:
 
 1. Start en beheert meerdere containers tegelijk.
