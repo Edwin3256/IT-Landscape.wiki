@@ -16,4 +16,8 @@ Dit heeft enkele voordelen:
 
 Praktische voorbeelden:
 
-1. Een startup die snelle ontwikkeling wilt
+1. Een startup die snelle ontwikkeling wilt, ze hoeven geen database te migreren of zich bezig te houden met de vaste structuur van tabellen.
+
+2. Een app waar profielen verschillende velden hebben, sommigen hebben een profielfoto, sommigen een link naar Instagram of TikTok, en anderen helemaal geen extra info.
+
+3. Het opslaan van grote hoeveelheden sensordata van een IoT apparaat met verschillende datatypes.
