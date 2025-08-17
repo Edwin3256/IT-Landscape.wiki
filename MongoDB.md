@@ -11,3 +11,9 @@ Dit heeft enkele voordelen:
 2. Goed voor ongestructureerde data die niet uniform is.
 
 3. Flexibel, verschillende documenten in dezelfde collectie kunnen verschillende velden hebben.
+
+![image](https://github.com/user-attachments/assets/e6d82977-7c95-4cce-8d5e-f3d4a7cc44f9)
+
+Praktische voorbeelden:
+
+1. Een startup die snelle ontwikkeling wilt
