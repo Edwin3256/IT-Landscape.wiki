@@ -21,3 +21,7 @@ Praktische voorbeelden:
 2. Een app waar profielen verschillende velden hebben, sommigen hebben een profielfoto, sommigen een link naar Instagram of TikTok, en anderen helemaal geen extra info.
 
 3. Het opslaan van grote hoeveelheden sensordata van een IoT apparaat met verschillende datatypes.
+
+# Installatie
+
+
