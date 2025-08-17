@@ -63,7 +63,7 @@ Hier is een voorbeeld van een Dockerfile:
 
 ![image](https://github.com/user-attachments/assets/fb864a1d-d251-4512-b17d-51251f5238ba)
 
-**FROM node:16**
+**FROM node:16**\
 Specifieert de base image die je gebruikt, in dit geval is het de base image van node.js v16. De base image is waarop je docker image op verder bouwt. Meestal is het een bestaand besturingssysteem of runtime (bv. node:18, python:3.11, ubuntu).
 
 **WORKDIR /app**
