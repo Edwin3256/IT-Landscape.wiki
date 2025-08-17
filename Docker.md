@@ -108,7 +108,7 @@ Bij de **`web`** service configureren we ook een working directory en de poorten
 Met **`depends_on: - db`** maken we duidelijk dat **`web`** afhankelijk is van **`db`**, waardoor **`db`** eerder opstart.\
 Ten slotte geven we het commando mee dat moet uitgevoerd worden zodra de container is opgestart: **`command: node server.js`**.
 
-Bij de **`db`** service configureren we een **`environment`**. Dit zegt Postgres welke user, paswoord en database hij moet creëren zodra de container is opgestart.\
+Bij de **`db`** service configureren we een environment. Dit zegt Postgres welke gebruiker, paswoord en database hij moet creëren zodra de container is opgestart.\
 Dan maken we een volume 'db_data' aan onder **`Volumes`**. Hierbij geven we de map mee binnen de container waar PostreSQL zijn data opslaat. Alles wat wordt opgeslagen in deze map, wordt ook weggeschreven naar **`db_data`**.
 
 Helemaal onderaan worden de volumes gedeclareerd. Zodra je een volume configureert moet je deze hier vermelden zodat Docker Compose er rekening mee kan houden.
